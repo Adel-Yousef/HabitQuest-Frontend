@@ -79,4 +79,4 @@ npm run dev
 - As a user, I want to filter challenges by categories or duration.
 - As a challenge creator, I want to see analytics about participant progress.
 
-
+### Backend README: https://github.com/Adel-Yousef/habitquest-backend
